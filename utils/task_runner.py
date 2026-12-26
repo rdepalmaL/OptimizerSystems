@@ -52,9 +52,9 @@ class TaskRunner:
         def completed(done: Future[Any]) -> None:
             try:
                 result = done.result()
-            except Exception as exc:  # noqa: BLE001 - delivered to the UI callback
+            except Exception as exc:
                 if on_error:
-                    self._schedule(lambda: on_error(exc))
+                    self._schedule(lambda exc=exc: on_error(exc))
                 else:
                     logger.exception("Tarefa em segundo plano falhou", exc_info=exc)
             else:
