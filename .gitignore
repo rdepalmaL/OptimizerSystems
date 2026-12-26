@@ -1,0 +1,44 @@
+# Credenciais e arquivos privados
+*.key
+*.pem
+*.pfx
+*.p12
+
+__pycache__/
+*.py[cod]
+build/
+dist/
+build_new/
+dist_new/
+*.spec~
+optimizer_backup.json
+optimizer_systems.log
+LogsOptimizerSystems/
+ArquivosOtimizacao/*.log
+.pytest_cache/
+
+# ==========================================
+# PROJETO ANDROID - REPOSITORIO SEPARADO
+# ==========================================
+/mobile/
+
+# ==========================================
+# TESTES E ARQUIVOS TEMPORARIOS
+# ==========================================
+.pytest-run-*/
+.pytest-tmp/
+.venv/
+venv/
+
+# ==========================================
+# CONFIGURACOES LOCAIS
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# ARQUIVOS SENSIVEIS
+# ==========================================
+.env
+.env.*
+!.env.example

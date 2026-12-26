@@ -1,0 +1,76 @@
+==============================
+COMO UTILIZAR OS OTIMIZADORES
+QNTBOOST
+==============================
+
+IMPORTANTE:
+Para que todas as funções funcionem corretamente, alguns arquivos DEVEM ser executados como ADMINISTRADOR.
+Sempre siga o passo a passo abaixo.
+
+--------------------------------
+1) AUMENTAR PRIORIDADE DE JOGOS NO SISTEMA
+--------------------------------
+
+Esse arquivo serve para otimizar o jogo colocando ele em PRIORIDADE MÁXIMA no sistema operacional, melhorando resposta, estabilidade e desempenho.
+
+Como utilizar:
+1. Dê dois cliques em "Aumentar Prioridade de jogos no Sistema.bat"
+2. O programa irá mostrar uma lista de jogos com NUMERAÇÃO
+3. Digite o número correspondente ao jogo que você utiliza
+4. Pressione ENTER
+5. A prioridade do jogo será ajustada automaticamente
+
+Pronto! Seu jogo agora estará rodando com prioridade máxima no Windows.
+
+--------------------------------
+2) LIMPAR MEMÓRIA RAM
+--------------------------------
+
+Esse arquivo faz uma limpeza completa da memória RAM, liberando memória ocupada desnecessariamente por processos em segundo plano.
+
+Como utilizar:
+1. Clique com o BOTÃO DIREITO do mouse em "Limpar Memória Ram.bat"
+2. Selecione "Executar como administrador"
+3. Aguarde o processo finalizar
+
+Recomendado executar antes de jogar ou quando o PC estiver lento.
+
+--------------------------------
+3) LIMPEZA COMPLETA DO SISTEMA
+--------------------------------
+
+Esse arquivo realiza uma limpeza geral do sistema, removendo:
+- Arquivos temporários
+- Resíduos do Windows
+- Dados desnecessários acumulados no sistema
+
+Como utilizar:
+1. Clique com o BOTÃO DIREITO do mouse em "Limpeza Completa do Sistema.bat"
+2. Selecione "Executar como administrador"
+3. Aguarde a conclusão da limpeza
+
+Isso ajuda a manter o Windows mais leve e organizado.
+
+--------------------------------
+4) VERIFICAÇÃO DO SISTEMA
+--------------------------------
+
+Esse arquivo verifica se o Windows possui arquivos corrompidos e tenta reparar automaticamente possíveis problemas no sistema.
+
+Como utilizar:
+1. Clique com o BOTÃO DIREITO do mouse em "Verificação do Sistema.bat"
+2. Selecione "Executar como administrador"
+3. Aguarde a verificação finalizar
+
+Recomendado executar caso o Windows apresente erros, travamentos ou comportamento estranho.
+
+--------------------------------
+DICAS FINAIS
+--------------------------------
+
+- Sempre execute os arquivos como ADMINISTRADOR quando indicado
+- Não feche o terminal durante a execução
+- Para melhores resultados, utilize os otimizadores com o Windows atualizado
+
+QNTBOOST ©
+Performance e otimização de verdade.
